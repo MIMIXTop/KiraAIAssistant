@@ -1,0 +1,9 @@
+[submodule "telegram_agent"]
+	path = telegram_agent
+	url = https://github.com/MIMIXTop/AntyCopyRightAgent.git
+[submodule "ml_service"]
+	path = ml_service
+	url = https://github.com/MIMIXTop/AntyCopyRightMLService.git
+[submodule "cpp_server"]
+	path = cpp_server
+	url = https://github.com/MIMIXTop/AntyCopyRightCppServer.git
